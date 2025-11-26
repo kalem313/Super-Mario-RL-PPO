@@ -1,0 +1,8 @@
+gym_super_mario_bros==7.4.0
+nes_py
+stable-baselines3[extra]
+gymnasium
+shimmy=0.2.1
+opencv-python
+torch
+matplotlib
